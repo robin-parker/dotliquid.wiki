@@ -1,5 +1,5 @@
 Additional filters are a collection of filters that contributors have found useful and submitted to the DotLiquid library.
-They are over and above the [Liquid syntax filters](https://shopify.github.io/liquid/filters/), so are not enabled by default (with the notable exception of [currency](#currency)).
+They are over and above the [Liquid syntax filters](https://shopify.github.io/liquid/filters/), so are not enabled by default (with the notable exception of [[currency]].
 
 ## For Designers
 These filters can be enabled on a per-render basis using the `addfilters` Tag.

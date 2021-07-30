@@ -4,6 +4,8 @@ Welcome to the DotLiquid wiki. The following links will help you get started wit
 * [[DotLiquid for Developers]]
 * [[DotLiquid for Designers]]
 * [[DotLiquid Drops]]
+* [[Additional filters]]
+* [[Additional tags|filters/param]]
 
 If you find any bugs in DotLiquid, or have a feature request, please log it as an issue in the [Issues](http://github.com/dotliquid/dotliquid/issues) section of this project.
 

@@ -1,4 +1,7 @@
-[[Home]]
+[[Home]] | [Change Log](https://github.com/dotliquid/dotliquid/blob/master/contributing.md)
+
+***
+
 * [[Developers guide|DotLiquid for Developers]]
 * [[Designers guide|DotLiquid for Designers]]
 * [[Drops|DotLiquid Drops]]

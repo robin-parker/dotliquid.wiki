@@ -1,3 +1,4 @@
+[[Home]]
 * [[Developers guide|DotLiquid for Developers]]
 * [[Designers guide|DotLiquid for Designers]]
 * [[Drops|DotLiquid Drops]]

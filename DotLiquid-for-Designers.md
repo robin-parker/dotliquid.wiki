@@ -30,7 +30,7 @@ will result in the following output, without extra line breaks:
 
 ## Date format strings
 
-When using the `date` filter, DotLiquid supports both Ruby and .NET date format strings (but not both at the same time). By default, it will use .NET date format strings. This can be changed by setting a configuration property:
+When using the `date` filter, DotLiquid supports both Ruby and .NET date format strings (but not both at the same time). By default, it will use .NET date format strings. You can change within a template using [[Runtime settings]], or request a global change from a Developer by setting a global property:
 ```C#
     Liquid.UseRubyDateFormat = true;
 ```
@@ -42,7 +42,12 @@ Using a .NET date format string within a template: `{{ SomeDateField | date:"MMM
 
 ## Filter and Output Casing
 
-Liquid by default uses Ruby casing for output fields and filters such as `{{ some_field | escape }}`.  DotLiquid uses this same convention by default, but can also be changed to use C# naming convention, in which case output fields and filters would be referenced like so `{{ SomeField | Escape }}`
+Liquid by default uses Ruby casing for output fields and filters such as `{{ some_field | escape }}`.  DotLiquid uses this same convention by default, but can also be changed to use C# naming convention, in which case output fields and filters would be referenced like so `{{ SomeField | Escape }}`.
+
+The naming convention can only be changed by a Developer using the global setting:
+```c#
+  Template.NamingConvention = new CSharpNamingConvention();
+```
 
 ## Includes
 

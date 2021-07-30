@@ -1,4 +1,4 @@
-[[Home]] | [Change Log](https://github.com/dotliquid/dotliquid/blob/master/contributing.md)
+[[Home]] | [Change Log](https://github.com/dotliquid/dotliquid/blob/master/contributing.md) | [Liquid](https://shopify.github.io/liquid/) | [Try online](http://dotliquidmarkup.org/try-online)
 
 ***
 

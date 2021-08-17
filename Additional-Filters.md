@@ -13,7 +13,7 @@ For example `Template.RegisterFilter(typeof(ExtendedFilters));` would register a
 | Filter | Category | Description |
 | --- | --- | --- |
 | [[currency]] | N/A - available by default | Converts the input object into a formatted currency as specified by the context culture. |
-| H | N/A - available by default | Use the Liquid [escape](https://shopify.github.io/liquid/filters/escape/) filter instead. |
+| H | N/A - available by default | __Deprecated__, use the Liquid [escape](https://shopify.github.io/liquid/filters/escape/) filter instead. |
 | [hmac_sha1](https://shopify.dev/api/liquid/filters/string-filters#hmac_sha1) | ShopifyFilters | See shopify docs
 | [hmac_sha256](https://shopify.dev/api/liquid/filters/string-filters#hmac_sha256) | ShopifyFilters | See shopify docs
 | ~~[json](https://shopify.dev/api/liquid/filters/string-filters#json)~~ | ShopifyFilters | See shopify docs

@@ -1,6 +1,6 @@
 [[Home]] 
-* [[Developers guide|DotLiquid for Developers]]
-* [[Designers guide|DotLiquid for Designers]]
+* [[Developer's guide|DotLiquid for Developers]]
+* [[Designer's guide|DotLiquid for Designers]]
 * [[Drops|DotLiquid Drops]]
 * [[Syntax Compatibility|DotLiquid Syntax Compatibility]]
   * [[DotLiquid 2.1 Syntax|DotLiquid-Syntax-Compatibility#strict-liquid-syntax-21]]

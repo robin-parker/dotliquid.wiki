@@ -7,21 +7,21 @@ Specifies an alternative culture to be used for rendering.
 
 - Equivalent global setting: `CultureInfo.CurrentCulture`
 - Options: Any language tag, such as `en-US`, `en-GB`, `fr-FR`, `de-DE`, etc.
-- Example: `{%-param culture='fr-FR'-%}`
+- Example: `{% param culture='fr-FR' %}`
 
 ## date_format
 Switches the format of the date filter to [Ruby (strftime)](https://docs.ruby-lang.org/en/2.2.0/DateTime.html#method-i-strftime) or [.NET](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 
 - Equivalent global setting: `Liquid.UseRubyDateFormat`
 - Options: `Ruby`, `Csharp`
-- Example: `{%-param date_format='ruby'-%}`
+- Example: `{% param date_format='ruby' %}`
 
 ## syntax
 Sets the supported syntax version, see [[DotLiquid Syntax Compatibility]] for more details.
 
 - Equivalent global setting: `Template.DefaultSyntaxCompatibilityLevel`
 - Options: `DotLiquid20`, `DotLiquid21`, etc.
-- Example: `{%-param syntax='DotLiquid21'-%}`
+- Example: `{% param syntax='DotLiquid21' %}`
 
 ## using
 Adds an Additional filter category to the filters available, see [[Additional Filters]] for more details.

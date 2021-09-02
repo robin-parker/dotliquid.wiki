@@ -1,11 +1,10 @@
-### titleize
 Capitalize all the words in the input sentence.
 
-#### Input
+## Input
 ```liquid
 {{ 'That is one sentence.' | titleize }}
 ```
-#### Output
+## Output
 ```html
 That Is One Sentence.
 ```

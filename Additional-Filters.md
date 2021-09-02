@@ -2,11 +2,11 @@ Additional filters are a collection of filters that contributors have found usef
 They are over and above the [Liquid syntax filters](https://shopify.github.io/liquid/filters/), so are not enabled by default (with the notable exception of [[currency]].
 
 ## For Designers
-These filters can be enabled on a per-render basis using the `addfilters` Tag.
-For example `{%- addfilters 'ShopifyFilters' -%}` would enable all filters in the ShopifyFilters category from the table below.
+Additional filters can be enabled on a per-render basis using [Runtime Settings].
+For example, adding `{%param using='ShopifyFilters'%}` to a template would enable all filters in the ShopifyFilters category (see table below).
 
 ## For Developers
-Filters can be registered globally with the `Template.RegisterFilters` method.
+Filters can be registered globally with the `Template.RegisterFilter` method.
 For example `Template.RegisterFilter(typeof(ExtendedFilters));` would register all filters in the ExtendedFilters category.
 
 ## Filters

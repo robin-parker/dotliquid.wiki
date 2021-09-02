@@ -22,3 +22,10 @@ Sets the supported syntax version, see [DotLiquid Syntax Compatibility] for more
 - Equivalent global setting: `Template.DefaultSyntaxCompatibilityLevel`
 - Options: `DotLiquid20`, `DotLiquid21`, etc.
 - Example: `{%-param syntax='DotLiquid21'-%}`
+
+## using
+Adds an Additional filter category to the filters available, see [Additional Filters] for more details.
+
+- Equivalent global setting: `Template.RegisterFilter`
+- Options: see [Additional Filters#Filters]
+- Example: `{%param using = 'ShopifyFilters'%}`

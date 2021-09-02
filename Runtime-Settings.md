@@ -17,15 +17,15 @@ Switches the format of the date filter to [Ruby (strftime)](https://docs.ruby-la
 - Example: `{%-param date_format='ruby'-%}`
 
 ## syntax
-Sets the supported syntax version, see [DotLiquid Syntax Compatibility] for more details.
+Sets the supported syntax version, see [[DotLiquid Syntax Compatibility]] for more details.
 
 - Equivalent global setting: `Template.DefaultSyntaxCompatibilityLevel`
 - Options: `DotLiquid20`, `DotLiquid21`, etc.
 - Example: `{%-param syntax='DotLiquid21'-%}`
 
 ## using
-Adds an Additional filter category to the filters available, see [Additional Filters] for more details.
+Adds an Additional filter category to the filters available, see [[Additional Filters]] for more details.
 
 - Equivalent global setting: `Template.RegisterFilter`
-- Options: see [Additional Filters#Filters]
+- Options: see [[Additional Filters#Filters]]
 - Example: `{%param using = 'ShopifyFilters'%}`

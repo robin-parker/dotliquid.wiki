@@ -9,7 +9,7 @@ Specifies an alternative culture to be used for rendering.
 - Options: Any language tag, such as `en-US`, `en-GB`, `fr-FR`, `de-DE`, etc.
 - Example: `{% param culture='fr-FR' %}`
 
-## Dates
+## DateFormat
 Switches the format of the date filter to [Ruby (strftime)](https://docs.ruby-lang.org/en/2.2.0/DateTime.html#method-i-strftime) or [.NET](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 
 - Equivalent global setting: `Liquid.UseRubyDateFormat`

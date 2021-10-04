@@ -13,7 +13,7 @@ Specifies an alternative culture to be used for rendering.
 Switches the format of the date filter to [Ruby (strftime)](https://docs.ruby-lang.org/en/2.2.0/DateTime.html#method-i-strftime) or [.NET](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 
 - Equivalent global setting: `Liquid.UseRubyDateFormat`
-- Options: `Ruby`, `Csharp`
+- Options: `ruby`, `dotnet`
 - Example: `{% param date_format='ruby' %}`
 
 ## Syntax

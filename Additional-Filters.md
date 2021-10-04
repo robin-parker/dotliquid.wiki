@@ -14,11 +14,11 @@ For example `Template.RegisterFilter(typeof(ExtendedFilters));` would register a
 | --- | --- | --- |
 | [[currency]] | N/A - available by default | Converts the input object into a formatted currency as specified by the context culture. |
 | H | N/A - available by default | __Deprecated__, use the Liquid [escape](https://shopify.github.io/liquid/filters/escape/) filter instead. |
-| [hmac_sha1](https://shopify.dev/api/liquid/filters/string-filters#hmac_sha1) | ShopifyFilters | See shopify docs
-| [hmac_sha256](https://shopify.dev/api/liquid/filters/string-filters#hmac_sha256) | ShopifyFilters | See shopify docs
-| ~~[json](https://shopify.dev/api/liquid/filters/string-filters#json)~~ | ShopifyFilters | See shopify docs
-| [md5](https://shopify.dev/api/liquid/filters/string-filters#md5) | ShopifyFilters | See shopify docs
-| [sha1](https://shopify.dev/api/liquid/filters/string-filters#sha1) | ShopifyFilters | See shopify docs
-| [sha256](https://shopify.dev/api/liquid/filters/string-filters#sha256) | ShopifyFilters | See shopify docs
+| [hmac_sha1](https://shopify.dev/api/liquid/filters/string-filters#hmac_sha1) | ShopifyFilters |
+| [hmac_sha256](https://shopify.dev/api/liquid/filters/string-filters#hmac_sha256) | ShopifyFilters |
+| ~~[json](https://shopify.dev/api/liquid/filters/string-filters#json)~~ | ShopifyFilters |
+| [md5](https://shopify.dev/api/liquid/filters/string-filters#md5) | ShopifyFilters |
+| [sha1](https://shopify.dev/api/liquid/filters/string-filters#sha1) | ShopifyFilters |
+| [sha256](https://shopify.dev/api/liquid/filters/string-filters#sha256) | ShopifyFilters |
 | [[titleize]] | ExtendedFilters | Capitalize all the words in the input sentence. |
 | [[upcase_first]] | ExtendedFilters | Converts just the first (non-whitespace) character to uppercase. |

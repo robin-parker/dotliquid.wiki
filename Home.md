@@ -4,7 +4,7 @@ Welcome to the DotLiquid wiki. The following links will help you get started wit
 * [[DotLiquid for Developers]] - how to integrate and extend the DotLiquid library.
 * [[DotLiquid for Designers]] - how to write a template for DotLiquid.
 * [[DotLiquid Drops]]
-* [[Unsupported filters]] - Liquid features not available in DotLiquid
+* [[Unsupported filters|DotLiquid-Syntax-Compatibility#unsupported-filters]] - Liquid features not available in DotLiquid
 * [[Additional filters]] - DotLiquid custom filters
 * [[Runtime settings]] - settings that can be configured by a template Designer
 

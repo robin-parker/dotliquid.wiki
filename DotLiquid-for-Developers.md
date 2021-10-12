@@ -13,6 +13,15 @@ You can store it in memory or in a cache for faster rendering later.
 All parameters you want to use in your DotLiquid templates have to be passed as parameters to the `Render` method.
 DotLiquid does not know about your C# (or VB.NET) local or instance variables. 
 
+### Configuration properties
+|Property|Default|Description
+|---|---|---
+|`Liquid.UseRubyDateFormat`|false|Toggles between the DotLiquid default (.NET) and the Liquid default (Ruby) date formats for template rendering.
+|`Template.DefaultSyntaxCompatibilityLevel`|DotLiquid20|Applies default syntax compatibility for template rendering.<br/>See [[DotLiquid Syntax Compatibility]]
+|`Template.FileSystem`|BlankFileSystem|Enables a file system location to be provided for storage of included templates
+|`Template.NamingConvention`|RubyNamingConvention|Naming convention used for template parsing (CSharp or Ruby).<br/>See [[DotLiquid Syntax Compatibility#naming-convention]]
+|`Template.RegexTimeOut`|10|TimeOut used for all Regex in DotLiquid
+
 ### Syntax Compatibility
 _Main Article: [[DotLiquid Syntax Compatibility]]_
 
@@ -36,7 +45,7 @@ _Note: Nested objects do not inherit their parent's rules in any case. Refer to 
 ## Extending DotLiquid
 
 Extending DotLiquid is very easy. If you do create useful filters or tags, please consider
-creating a "pull request" to this repository (dotliquid/dotliquid). Refer to our [Contributing Guidelines](https://github.com/dotliquid/dotliquid/blob/master/contributing.md) for more information.
+creating a [pull request](https://github.com/dotliquid/dotliquid/pulls) to this repository. Refer to our [Contributing Guidelines](https://github.com/dotliquid/dotliquid/blob/master/contributing.md) for more information.
 
 ### Additional filters
 _Main Article: [[Additional Filters]]_

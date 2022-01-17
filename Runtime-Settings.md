@@ -1,6 +1,8 @@
-System Developer will configure global settings that in most cases meet the needs of template Designers. However, if a template Designer needs to change a setting at runtime, they can use a `param` tag to do so.
+DotLiquid empowers the user of the library to define several settings that impact the expected template syntax and output. However, template writers may need to override a setting at runtime. The `param` tag enables them to do so.
 
-`param` is an extension to the Liquid syntax and is used within a template, For example: `{% param syntax = 'DotLiquid22' %}`. It is applied to the context during rendering and will not modify any global settings.
+`param` is a custom tag used within a template. It is applied to the context during rendering and will not modify any global settings. It does not impact parsing.
+
+Usage: `{% param name = 'value' %}` where name is not case-sensitive.
 
 ## Culture
 Specifies an alternative culture to be used for rendering.
@@ -14,7 +16,7 @@ Switches the format of the date filter to [Ruby (strftime)](https://docs.ruby-la
 
 - Equivalent global setting: `Liquid.UseRubyDateFormat`
 - Options: `ruby`, `dotnet`
-- Example: `{% param date_format='ruby' %}`
+- Example: `{% param date_format='ruby' %}` (underscore is optional)
 
 ## Syntax
 Sets the supported syntax version, see [[DotLiquid Syntax Compatibility]] for more details.
@@ -24,7 +26,7 @@ Sets the supported syntax version, see [[DotLiquid Syntax Compatibility]] for mo
 - Example: `{% param syntax='DotLiquid21' %}`
 
 ## Using
-Adds an Additional filter category to the filters available, see [[Additional Filters]] for more details.
+Enables usage of an additional filter category, see [[Additional Filters]] for more details.
 
 - Equivalent global setting: `Template.RegisterFilter`
 - Options: see [[Additional Filters#Filters]]

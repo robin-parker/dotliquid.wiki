@@ -6,5 +6,6 @@
   * [[Unsupported filters|DotLiquid-Syntax-Compatibility#unsupported-filters]]
   * [[DotLiquid 2.1 Syntax|DotLiquid-Syntax-Compatibility#strict-liquid-syntax-21]]
   * [[DotLiquid 2.2 Syntax|DotLiquid-Syntax-Compatibility#strict-liquid-syntax-22]]
+  * [[DotLiquid 2.2a Syntax|DotLiquid-Syntax-Compatibility#strict-liquid-syntax-22a]]
 * [[Additional filters]]
 * [[Runtime settings]]

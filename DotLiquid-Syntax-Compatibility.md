@@ -11,7 +11,6 @@ Due to practical and historical considerations, there are differences between th
 * [Unsupported Filters](#unsupported-filters) - We are aware of some filters not working at present. This includes, but is not limited to:
    * `json` and other Shopify extended filters (feature request [#384](https://github.com/dotliquid/dotliquid/issues/384))
    * `echo` and `liquid` (feature request [#438](https://github.com/dotliquid/dotliquid/issues/438))
-   * `slice` on arrays (bug [#455](https://github.com/dotliquid/dotliquid/issues/455))
    * *Please create an issue if you notice any other differences or gaps.*
 
 # Developers - Implementation
@@ -37,6 +36,9 @@ There are several ways to opt-in to the new DotLiquid 2.1 syntax:
 
 ## Strict Liquid Syntax 2.2
 Render changes is similar to the above, using the flag `SyntaxCompatibility.DotLiquid22`. Parse changes can be enabled globally as above or by calling `Template.Parse(string, SyntaxCompatibility)`
+
+## Strict Liquid Syntax 2.2a
+The default response from the Slice filter is null in DotLiquid for an empty slice, whilst for Liquid it should be and empty string.
 
 ## Unsupported Filters
 Extending DotLiquid is very easy. See <https://github.com/dotliquid/dotliquid/wiki/DotLiquid-for-Developers#create-your-own-filters> to implement any needed filters that are not provided out of the box. Example for JSON output (depends on Newtonsoft Json.NET)

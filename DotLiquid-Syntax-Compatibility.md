@@ -8,6 +8,7 @@ Due to practical and historical considerations, there are differences between th
 * [Naming Convention](#naming-convention) - As this template syntax emulates the Ruby syntax, two conventions are included with this library. By default, filters and operators will use the snake_case naming convention of Ruby. Alternatively, developers can opt for PascalCase more familiar to the C# world.
 * [Strict Liquid Syntax 2.1](#strict-liquid-syntax-21) - DotLiquid 2.1 attempts to align several filters with the Ruby counterparts. For backward compatibility reasons, this is not the default. If the project is still using DotLiquid 2.0 syntax, see Issue [#419](https://github.com/dotliquid/dotliquid/issues/419) for a list of differences in the filters `date`, `replace`, `replace_first`, `remove_first`, `capitalize` and math related filters.
 * [Strict Liquid Syntax 2.2](#strict-liquid-syntax-22) - DotLiquid 2.2 continues the work aligning DotLiquid with its Ruby counterpart. See Issue [#432](https://github.com/dotliquid/dotliquid/issues/432) for a list of differences in `sort` and `capitalize` filters. There is also stricter parsing changes. Additionally, dictionary handling within for loops has changed - see Issue [#443](https://github.com/dotliquid/dotliquid/issues/443).
+* [Strict Liquid Syntax 2.2a](#strict-liquid-syntax-22a) - A few minor Liquid vs. DotLiquid inconsistencies in the Slice filter were fixed during the implementation of slice on arrays (Issue #455)
 * [Unsupported Filters](#unsupported-filters) - We are aware of some filters not working at present. This includes, but is not limited to:
    * `json` and other Shopify extended filters (feature request [#384](https://github.com/dotliquid/dotliquid/issues/384))
    * `echo` and `liquid` (feature request [#438](https://github.com/dotliquid/dotliquid/issues/438))
@@ -38,7 +39,7 @@ There are several ways to opt-in to the new DotLiquid 2.1 syntax:
 Render changes is similar to the above, using the flag `SyntaxCompatibility.DotLiquid22`. Parse changes can be enabled globally as above or by calling `Template.Parse(string, SyntaxCompatibility)`
 
 ## Strict Liquid Syntax 2.2a
-The default response from the Slice filter is null in DotLiquid for an empty slice, whilst for Liquid it should be and empty string.
+The default response from the Slice filter is null for DotLiquid, whilst for Liquid it should be and empty string.
 
 ## Unsupported Filters
 Extending DotLiquid is very easy. See <https://github.com/dotliquid/dotliquid/wiki/DotLiquid-for-Developers#create-your-own-filters> to implement any needed filters that are not provided out of the box. Example for JSON output (depends on Newtonsoft Json.NET)

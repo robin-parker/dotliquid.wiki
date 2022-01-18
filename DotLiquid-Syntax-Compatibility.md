@@ -42,7 +42,7 @@ Render changes is similar to the above, using the flag `SyntaxCompatibility.DotL
 The default response from the Slice filter is null for DotLiquid, whilst for Liquid it should be and empty string.
 
 ## Unsupported Filters
-Extending DotLiquid is very easy. See <https://github.com/dotliquid/dotliquid/wiki/DotLiquid-for-Developers#create-your-own-filters> to implement any needed filters that are not provided out of the box. Example for JSON output (depends on Newtonsoft Json.NET)
+Extending DotLiquid is very easy. See [[create your own filters|DotLiquid-for-Developers#create-your-own-filters]] to implement any needed filters that are not provided out of the box. Example for JSON output (depends on Newtonsoft Json.NET)
 ```c#
     public static string Json(object input)
     {

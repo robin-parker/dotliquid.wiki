@@ -6,40 +6,46 @@ Due to practical and historical considerations, there are differences between th
 
 * [Date Format](#date-format) - When using the `date` filter, DotLiquid supports both Ruby and .NET date format strings (but not both at the same time). By default, it will use .NET date format strings. .NET Format strings can be found at <http://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.110).aspx>
 * [Naming Convention](#naming-convention) - As this template syntax emulates the Ruby syntax, two conventions are included with this library. By default, filters and operators will use the snake_case naming convention of Ruby. Alternatively, developers can opt for PascalCase more familiar to the C# world.
-* [Strict Liquid Syntax 2.1](#strict-liquid-syntax-21) - DotLiquid 2.1 attempts to align several filters with the Ruby counterparts. For backward compatibility reasons, this is not the default. If the project is still using DotLiquid 2.0 syntax, see Issue [#419](https://github.com/dotliquid/dotliquid/issues/419) for a list of differences in the filters `date`, `replace`, `replace_first`, `remove_first`, `capitalize` and math related filters.
-* [Strict Liquid Syntax 2.2](#strict-liquid-syntax-22) - DotLiquid 2.2 continues the work aligning DotLiquid with its Ruby counterpart. See Issue [#432](https://github.com/dotliquid/dotliquid/issues/432) for a list of differences in `sort` and `capitalize` filters. There is also stricter parsing changes. Additionally, dictionary handling within for loops has changed - see Issue [#443](https://github.com/dotliquid/dotliquid/issues/443).
-* [Strict Liquid Syntax 2.2a](#strict-liquid-syntax-22a) - A few minor Liquid vs. DotLiquid inconsistencies in the Slice filter were fixed during the implementation of slice on arrays (Issue #455)
 * [Unsupported Filters](#unsupported-filters) - We are aware of some filters not working at present. This includes, but is not limited to:
    * `json` and other Shopify extended filters (feature request [#384](https://github.com/dotliquid/dotliquid/issues/384))
    * `echo` and `liquid` (feature request [#438](https://github.com/dotliquid/dotliquid/issues/438))
    * *Please create an issue if you notice any other differences or gaps.*
 
+## Strict Liquid Syntax versions
+DotLiquid contributors are working to align filters with their Ruby counterparts. For backward compatibility reasons, this is not the default
+
+[Strict Liquid Syntax](#strict-liquid-syntax) can be switch to any of the version below.
+|*Syntax*|*Notes*|
+|---|---|
+|`DotLiquid20`|This is the original and default syntax for DotLiquid 2.x|
+|`DotLiquid21`|DotLiquid 2.1 attempts to align several filters with the Ruby counterparts. For backward compatibility reasons, this is not the default. If the project is still using DotLiquid 2.0 syntax, see Issue [#419](https://github.com/dotliquid/dotliquid/issues/419) for a list of differences in the filters `date`, `replace`, `replace_first`, `remove_first`, `capitalize` and math related filters.|
+|`DotLiquid22`|DotLiquid 2.2 continues the work aligning DotLiquid with its Ruby counterpart. See Issue [#432](https://github.com/dotliquid/dotliquid/issues/432) for a list of differences in `sort` and `capitalize` filters. There is also stricter parsing changes. Additionally, dictionary handling within for loops has changed - see Issue [#443](https://github.com/dotliquid/dotliquid/issues/443).|
+|`DotLiquid22a`|A few minor Liquid vs. DotLiquid inconsistencies in the Slice filter were fixed during the implementation of slice on arrays [#455](https://github.com/dotliquid/dotliquid/issues/455).|
+
+
 # Developers - Implementation
 ## Date Format
-This can be changed by setting a configuration property:
+By default DotLiquid supports the [.NET date format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings), this can be changed to [Ruby strftime date format](https://ruby-doc.org/core-3.1.0/Time.html#method-i-strftime) by setting a configuration property:
 ```c#
     Liquid.UseRubyDateFormat = true;
 ```
 ## Naming Convention
 To allow your designers to use PascalCase (e.g. `ReplaceFirst` instead of `replace_first` and `StartsWith` instead of `starts_with`) set `Template.NamingConvention = new CSharpNamingConvention();` before rendering.
 
-## Strict Liquid Syntax 2.1
-There are several ways to opt-in to the new DotLiquid 2.1 syntax:
-1. Global - `Template.DefaultSyntaxCompatibilityLevel = SyntaxCompatibility.DotLiquid21;`
-2. Instance - Construct a custom RenderParameters class, set SyntaxCompatibilityLevel, and pass to the Template.Render method. Example:
+## Strict Liquid Syntax
+We are working to close gaps between DotLiquid and the Liquid syntax. By default any breaking syntax changes will be disabled to protect existing library users from unexpected results.
+
+The default syntax is `DotLiquid20`, but there are several ways to opt-in to the newer DotLiquid syntax:
+
+1. **Global** - `Template.DefaultSyntaxCompatibilityLevel = SyntaxCompatibility.DotLiquid21;`
+2. **Instance** - Construct a custom RenderParameters class, set SyntaxCompatibilityLevel, and pass to the Template.Render method. Example:
 ```c#
     var renderParameters = new RenderParameters(System.Globalization.CultureInfo.InvariantCulture) {
         SyntaxCompatibilityLevel = SyntaxCompatibility.DotLiquid21
     };
     Template.Parse(@"{{ 'disney land' | capitalize }}").Render(renderParameters);
 ```
-3. Runtime - While this is not included in the library, it is certainly possible to offer the designers the choice or mark template files explicitly as being ready for the latest syntax. For an example, see https://gist.github.com/microalps/ece898fa2f35bcdafa67e883faa0d5b5, register with `Template.RegisterTag<Param>("param")` and set with `{% param syntax = 'DotLiquid21' %}`
-
-## Strict Liquid Syntax 2.2
-Render changes is similar to the above, using the flag `SyntaxCompatibility.DotLiquid22`. Parse changes can be enabled globally as above or by calling `Template.Parse(string, SyntaxCompatibility)`
-
-## Strict Liquid Syntax 2.2a
-The default response from the Slice filter is null for DotLiquid, whilst for Liquid it should be and empty string.
+3. **Runtime** - Template designers can configure syntax within a template, see [[Runtime-Settings#Syntax]].
 
 ## Unsupported Filters
 Extending DotLiquid is very easy. See [[create your own filters|DotLiquid-for-Developers#create-your-own-filters]] to implement any needed filters that are not provided out of the box. Example for JSON output (depends on Newtonsoft Json.NET)

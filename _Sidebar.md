@@ -4,6 +4,6 @@
 * [[Drops|DotLiquid Drops]]
 * [[Syntax Compatibility|DotLiquid Syntax Compatibility]]
   * [[Unsupported filters|DotLiquid-Syntax-Compatibility#unsupported-filters]]
-  * [[Strict Liquid Syntax|Strict Liquid Syntax#strict-liquid-syntax]]
+  * [[Strict Liquid Syntax|DotLiquid-Syntax-Compatibility#strict-liquid-syntax]]
 * [[Additional filters]]
 * [[Runtime settings]]

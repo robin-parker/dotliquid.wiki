@@ -11,10 +11,10 @@ Due to practical and historical considerations, there are differences between th
    * `echo` and `liquid` (feature request [#438](https://github.com/dotliquid/dotliquid/issues/438))
    * *Please create an issue if you notice any other differences or gaps.*
 
-## Strict Liquid Syntax versions
-DotLiquid contributors are working to align filters with their Ruby counterparts. For backward compatibility reasons, this is not the default
+## Strict Liquid Syntax
+DotLiquid contributors are working to align filters with their Ruby counterparts. _For backward compatibility reasons, this is not the default_.
 
-[Strict Liquid Syntax](#strict-liquid-syntax) can be switch to any of the version below.
+You can opt-in to one of the newer DotLiquid syntax listed below using the options outlined under [Syntax Compatibility](#syntax-compatibility).
 |*Syntax*|*Notes*|
 |---|---|
 |`DotLiquid20`|This is the original and default syntax for DotLiquid 2.x|
@@ -32,10 +32,10 @@ By default DotLiquid supports the [.NET date format](https://docs.microsoft.com/
 ## Naming Convention
 To allow your designers to use PascalCase (e.g. `ReplaceFirst` instead of `replace_first` and `StartsWith` instead of `starts_with`) set `Template.NamingConvention = new CSharpNamingConvention();` before rendering.
 
-## Strict Liquid Syntax
-We are working to close gaps between DotLiquid and the Liquid syntax. By default any breaking syntax changes will be disabled to protect existing library users from unexpected results.
+## Syntax Compatibility
+We are working to close gaps between DotLiquid and the Liquid syntax. By default any breaking syntax changes are disabled to protect existing library users from unexpected results.
 
-The default syntax is `DotLiquid20`, but there are several ways to opt-in to the newer DotLiquid syntax:
+There are several ways to opt-in to the newer DotLiquid syntax:
 
 1. **Global** - `Template.DefaultSyntaxCompatibilityLevel = SyntaxCompatibility.DotLiquid21;`
 2. **Instance** - Construct a custom RenderParameters class, set SyntaxCompatibilityLevel, and pass to the Template.Render method. Example:

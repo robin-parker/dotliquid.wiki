@@ -22,10 +22,9 @@ You can opt-in to one of the newer DotLiquid syntax listed below using the optio
 |`DotLiquid22`|DotLiquid 2.2 continues the work aligning DotLiquid with its Ruby counterpart. See Issue [#432](https://github.com/dotliquid/dotliquid/issues/432) for a list of differences in `sort` and `capitalize` filters. There is also stricter parsing changes. Additionally, dictionary handling within for loops has changed - see Issue [#443](https://github.com/dotliquid/dotliquid/issues/443).|
 |`DotLiquid22a`|A few minor Liquid vs. DotLiquid inconsistencies in the Slice filter were fixed during the implementation of slice on arrays [#455](https://github.com/dotliquid/dotliquid/issues/455).|
 
-
 # Developers - Implementation
 ## Date Format
-By default DotLiquid supports the [.NET date format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings), this can be changed to [Ruby strftime date format](https://ruby-doc.org/core-3.1.0/Time.html#method-i-strftime) by setting a configuration property:
+This can be changed by setting a configuration property:
 ```c#
     Liquid.UseRubyDateFormat = true;
 ```

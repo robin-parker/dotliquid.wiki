@@ -20,9 +20,9 @@ EST: 2020-02-29T04:10:11-05:00
 When a target timezone is not specified, the system timezone is used.
 ## Input
 ```liquid
-Hawaii: {{ '2021-02-26T09:00:00Z' | time_zone: 'Hawaiian Standard Time' }}
+Hawaii: {{ '2020-02-29T12:10:11+00:00' | time_zone: 'Hawaiian Standard Time' }}
 ```
 ## Output
 ```html
-Hawaii: 2021-02-25T23:00:00-10:00
+Hawaii: 2020-02-29T02:10:11-10:00
 ```

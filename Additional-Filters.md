@@ -23,4 +23,5 @@ You may also [[create your own filters|DotLiquid-for-Developers#create-your-own-
 | [sha256](https://shopify.dev/api/liquid/filters/string-filters#sha256) | ShopifyFilters |
 | [[titleize]] | ExtendedFilters | Capitalize all the words in the input sentence. |
 | [[upcase_first]] | ExtendedFilters | Converts just the first (non-whitespace) character to uppercase. (This differs from capitalize as subsequent characters are not altered to lowercase.) |
-| [[convert_time]] | ExtendedFilters | Converts a UNIX Epoch timestamp in milliseconds, or a date-time value into a target time-zone. |
+| [[unix_ms]] | ExtendedFilters | Converts a UNIX Epoch timestamp in milliseconds to a DateTimeOffset. |
+| [[time_zone]] | ExtendedFilters | Converts a DateTimeOffset or ISO-8601 datetime string to a target timezone. |

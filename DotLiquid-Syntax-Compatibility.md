@@ -19,7 +19,7 @@ You can opt-in to one of the newer DotLiquid syntax listed below using the optio
 |---|---|
 |`DotLiquid20`|This is the original and default syntax for DotLiquid 2.x|
 |`DotLiquid21`|DotLiquid 2.1 attempts to align several filters with the Ruby counterparts. For backward compatibility reasons, this is not the default. If the project is still using DotLiquid 2.0 syntax, see Issue [#419](https://github.com/dotliquid/dotliquid/issues/419) for a list of differences in the filters `date`, `replace`, `replace_first`, `remove_first`, `capitalize` and math related filters.|
-|`DotLiquid22`|DotLiquid 2.2 continues the work aligning DotLiquid with its Ruby counterpart. See Issue [#432](https://github.com/dotliquid/dotliquid/issues/432) for a list of differences in `sort` and `capitalize` filters. There is also stricter parsing changes. Additionally, dictionary handling within for loops has changed - see Issue [#443](https://github.com/dotliquid/dotliquid/issues/443).|
+|`DotLiquid22`|DotLiquid 2.2 continues the work aligning DotLiquid with its Ruby counterpart. See Issue [#432](https://github.com/dotliquid/dotliquid/issues/432) for a list of differences in `sort` and `capitalize` filters. There is also stricter parsing changes. Additionally, dictionary handling within for loops has changed - see Issue [#443](https://github.com/dotliquid/dotliquid/issues/443). <p/><p/> DotLiquid 2.2 introduces a new way to parse templates. Since `Parse` is called before `Render`, setting the `RenderParameters` will have no effect. Similarly, runtime parameters will have no effect on parse phase. Instead, `Parse` changes can be enabled globally as above or by calling `Template.Parse(string, SyntaxCompatibility)`. |
 |`DotLiquid22a`|A few minor Liquid vs. DotLiquid inconsistencies in the Slice filter were fixed during the implementation of slice on arrays [#455](https://github.com/dotliquid/dotliquid/issues/455).|
 
 # Developers - Implementation
@@ -44,7 +44,7 @@ There are several ways to opt-in to the newer DotLiquid syntax:
     };
     Template.Parse(@"{{ 'disney land' | capitalize }}").Render(renderParameters);
 ```
-3. **Runtime** - Template designers can configure syntax within a template, see [[Runtime-Settings#Syntax]].
+3. **Runtime** - designers can mark template files explicitly to render with the latest syntax. This is set with `{% param syntax = 'DotLiquid21' %}`. See [[Runtime-Settings#Syntax]] for more information.
 
 ## Unsupported Filters
 Extending DotLiquid is very easy. See [[create your own filters|DotLiquid-for-Developers#create-your-own-filters]] to implement any needed filters that are not provided out of the box. Example for JSON output (depends on Newtonsoft Json.NET)
